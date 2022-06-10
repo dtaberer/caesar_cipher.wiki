@@ -13,9 +13,11 @@ You will need to remember how to convert a string into a number. Don’t forget 
 
 `# ### 1 file inspected, no offenses detected`
 
-### # Usage:
+## # Usage:
 
-> `encrypt = CaesarCipher.new(5)`
+`encrypt = CaeserCipher.new(5)`
+
+### # Encrypt
 
 > `encrypt.cipher('What a string!')`
 
@@ -24,7 +26,7 @@ You will need to remember how to convert a string into a number. Don’t forget 
 > `=> "Bmfy f xywnsl!"`
 
 
-### # To Decrypt
+### # Decrypt
 > `encrypt.decipher("Bmfy f xywnsl!")`
 
 > `Using rotate factor of 5`
