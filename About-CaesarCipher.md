@@ -36,7 +36,11 @@ You will need to remember how to convert a string into a number. Don’t forget 
 # Unit Test results
 `$ rspec -f d spec/`
 
-`CaesarCipher #cipher Using rotate factor of 1`
+
+`#cipher`
+
+
+`Using rotate factor of 1`
 
 `should return 'BCD' when we call the cipher method with 'ABC'`
 `Using rotate factor of 1`
@@ -51,12 +55,14 @@ You will need to remember how to convert a string into a number. Don’t forget 
 `Using rotate factor of 1`
 
 `should return 'Acb' when we call the cipher method with 'Zab'`
+
 `#decipher`
+
 
 `Using rotate factor of 1`
 
 `should return 'ABC' when we call the decipher method with 'BCD'`
- Using rotate factor of 1`
+`Using rotate factor of 1`
 
 `should return 'cde' when we call the decipher method with 'def'`
 `Using rotate factor of 1`
